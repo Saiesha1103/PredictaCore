@@ -1,0 +1,13 @@
+{
+  "name": "predictacore-backend",
+  "version": "1.0.0",
+  "description": "PredictaCore Node.js backend — zero external dependencies",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "engines": { "node": ">=18.0.0" },
+  "keywords": ["predictive-maintenance", "iot", "machine-health"],
+  "license": "MIT"
+}
